@@ -259,6 +259,7 @@
 *Tools for auditing, scanning, and testing Claude Code and its ecosystem.*
 
 ### Claude Code Specific
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for Claude Code with secret scanning, a destructive-command firewall, mutation scoring and flaky-test detection.
 
 - [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) - Official Anthropic GitHub Action for AI-powered security review of PRs.
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Professional scanner: AI agents, MCP servers, skills. Auto-discovers and validates across 15+ risk categories.
