@@ -124,6 +124,7 @@
 - [SecureMCP](https://github.com/makalin/SecureMCP) - Audit MCP for OAuth leaks, prompt injection, rogue servers, and tool poisoning.
 - [mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) - Pre-use safety examination tool with vulnerability database.
 - [MCP Security Audit (npm)](https://github.com/qianniuspace/mcp-security-audit) - Audits npm dependencies in MCP servers for known vulnerabilities via registry.
+- [Credenzo](https://github.com/adudley78/credenzo) - Offline scanner and lock for MCP servers, skills and hooks. Runs as an MCP server and Claude Code plugin, so Claude vets a server before it adds one.
 
 ### Gateways and Proxies
 
