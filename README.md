@@ -109,6 +109,7 @@
 - [claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability) - Real-time monitoring for multi-agent Claude Code sessions via hook event tracking.
 - [claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) - Comprehensive project configuration example with hooks, skills, agents, commands, and GitHub Actions workflows.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA's toolkit for programmable LLM guardrails with Colang language for dialog flow control. ~4.5k stars.
+- [Rollcage](https://github.com/frankTurtle/rollcage) - Claude Code hook blocking secret reads, force-pushes, out-of-repo writes and unlisted network hosts, with tamper-evident audit logging, plus GitHub Actions for PR risk gating, secret scanning and SBOM triage.
 
 ## 🔌 MCP Security
 
