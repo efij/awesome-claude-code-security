@@ -116,6 +116,7 @@
 
 ### Scanners and Auditors
 
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency scanner for Claude Code settings, hooks, MCP servers, and skills; catches pre-trust-dialog hook execution (CVE-2025-59536 class), auto-approved project MCP servers, wildcard permissions, and plaintext credentials. `clawguard --strict` works as a CI gate.
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Professional security scanner for AI agents, MCP servers, and skills covering 15+ risk categories.
 - [mcp-scan (Invariant Labs)](https://github.com/invariantlabs-ai/mcp-scan) - MCP security scanner with proxy mode for real-time scanning without infrastructure changes.
 - [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Cisco's scanner for detecting threats and security findings in MCP servers.
