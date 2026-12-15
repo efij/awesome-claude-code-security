@@ -261,6 +261,7 @@
 ### Claude Code Specific
 
 - [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) - Official Anthropic GitHub Action for AI-powered security review of PRs.
+- [ctxvet](https://github.com/xmanrey981-design/ctxvet) - Zero-dependency Node.js security, drift, and token-budget auditor for CLAUDE.md, AGENTS.md, and MCP configs, detecting hidden Unicode, prompt injection, and leaked secrets with SARIF output.
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Professional scanner: AI agents, MCP servers, skills. Auto-discovers and validates across 15+ risk categories.
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Claude Code skills for security research, vulnerability detection, and audit workflows.
 - [Claude Code Security Auditor](https://github.com/danielrosehill/Claude-Code-Security-Auditor) - Pattern for device-level security audits using Claude Code.
