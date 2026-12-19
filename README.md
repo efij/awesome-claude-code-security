@@ -102,6 +102,7 @@
 
 *Hook systems and runtime enforcement for Claude Code.*
 
+- [Axivow](https://github.com/UzJu/Axivow) - Open-source, self-hosted AIDR platform adding Claude Code runtime policy hooks, session replay, skill and MCP risk review, and an AI gateway.
 - [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) - Plugin intercepting destructive git/filesystem commands before execution. Semantic argument parsing distinguishes safe from dangerous operations.
 - [Lasso claude-hooks](https://github.com/lasso-security/claude-hooks) - Prompt injection defense hooks: scans files, web fetches, and command output in real-time. Detects 50+ injection patterns in READMEs, HTML comments, and docs.
 - [claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) - Advanced hook patterns and techniques for Claude Code security automation.
