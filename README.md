@@ -264,6 +264,7 @@
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Professional scanner: AI agents, MCP servers, skills. Auto-discovers and validates across 15+ risk categories.
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Claude Code skills for security research, vulnerability detection, and audit workflows.
 - [Claude Code Security Auditor](https://github.com/danielrosehill/Claude-Code-Security-Auditor) - Pattern for device-level security audits using Claude Code.
+- [ward](https://github.com/whereisdw/ward) - Offline Rust CLI that audits Claude Code hooks, MCP configs, skills, and plugins across 29 security rules before untrusted code runs.
 
 ### MCP Scanners
 
