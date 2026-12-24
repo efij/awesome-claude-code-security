@@ -82,6 +82,7 @@
 - [StepSecurity: Securing Claude Code in GitHub Actions](https://www.stepsecurity.io/blog/anthropics-claude-code-action-security-how-to-secure-claude-code-in-github-actions-with-harden-runner) - Harden-Runner integration for network monitoring and tamper-proof logs in CI.
 - [Cycode: Anthropic Claude Code Security & AppSec](https://cycode.com/blog/anthropic-claude-code-security-appsec/) - Analysis of Claude Code's security model from an AppSec vendor perspective.
 - [Snyk: Why Claude Code Security Is Great News](https://snyk.io/articles/anthropic-launches-claude-code-security/) - Industry analysis of Anthropic's security capabilities and what they mean for secure development.
+- [Xod](https://github.com/CloudCorpRecords/xod) - Desktop app that auto-approves Claude Code tool calls against a policy the owner sets outside the model, keeping agents moving inside a defined boundary.
 
 ## 📦 Sandboxing and Isolation
 
