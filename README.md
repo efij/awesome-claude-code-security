@@ -276,6 +276,7 @@
 
 - [LLM Guard (Protect AI)](https://github.com/protectai/llm-guard) - Input/output validation, PII detection, toxicity filtering, secrets scanning. ~4k stars.
 - [NeMo Guardrails (NVIDIA)](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails with Colang for dialog flow control and vulnerability scanning. ~4.5k stars.
+- [vars](https://github.com/helpvarsai-alt/vars) - Local guard for Claude Code and Codex: snapshots files, caps agent spend, undoes changes, and scrubs secrets. ~1.6 MB static Rust binary; restores 20,000 files (81.9 MB) in 8.81 s.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Red-team LLM apps: adaptive attacks, CI/CD integration, declarative configs. ~6k stars.
 - [Garak (NVIDIA)](https://github.com/NVIDIA/garak) - Generative AI red-teaming: 37+ probes, 23 backends, prompt injection to data extraction.
 - [PyRIT (Microsoft)](https://github.com/Azure/PyRIT) - Enterprise red-teaming for generative AI in Azure environments.
