@@ -132,7 +132,7 @@
 - [Secure MCP Gateway (Enkrypt)](https://github.com/enkryptai/secure-mcp-gateway) - Admin-level gateway with guardrails at each MCP server to block injection, exfiltration, and unauthorized access.
 - [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) - Plugin-based gateway that intercepts and sanitizes sensitive information across MCP orchestration.
 - [IBM ContextForge](https://ibm.github.io/mcp-context-forge/) - Open-source registry and proxy federating MCP/A2A/REST APIs with centralized governance and discovery.
-- [Zytto](https://github.com/webinadvance/zytto) - Local masking proxy for Claude Code and agentic CLIs: names, emails, paths and keys are replaced with consistent pseudonyms before anything leaves your machine, then reversed in responses.
+- [Zytto](https://github.com/webinadvance/zytto) - Local proxy for Claude Code and Codex CLI that replaces detected names, emails, paths and keys with placeholders before requests leave your machine, and restores them in replies. Beta.
 - [awesome-mcp-gateways](https://github.com/e2b-dev/awesome-mcp-gateways) - Curated list of MCP gateway products and solutions.
 
 ### Standards and Checklists
