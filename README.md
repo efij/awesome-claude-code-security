@@ -229,7 +229,7 @@
 
 - [Plugin Discovery & Trust Model](https://code.claude.com/docs/en/discover-plugins) - Official plugin marketplace: trust considerations, managed restrictions, organizational controls.
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic's official managed plugin directory.
-- [bloodwall](https://github.com/yanstd888/bloodwall) - Local PreToolUse/PostToolUse firewall binary that denies credential-file reads, redacts secrets in tool output, and hash-pins MCP configs; no network, no telemetry.
+
 - [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) - Supply-chain safety plugin: intercepts destructive commands before execution.
 - [MCP Server Security Standard](https://github.com/mcp-security-standard/mcp-server-security-standard) - Certification framework for MCP servers with compliance levels and evidence schemas.
 - [awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins) - Curated list of slash commands, subagents, MCP servers, and hooks.
