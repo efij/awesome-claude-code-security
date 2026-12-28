@@ -102,6 +102,7 @@
 
 *Hook systems and runtime enforcement for Claude Code.*
 
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Local PreToolUse/PostToolUse firewall binary that denies credential-file reads, redacts secrets in tool output, and hash-pins MCP configs; no network, no telemetry.
 - [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) - Plugin intercepting destructive git/filesystem commands before execution. Semantic argument parsing distinguishes safe from dangerous operations.
 - [Lasso claude-hooks](https://github.com/lasso-security/claude-hooks) - Prompt injection defense hooks: scans files, web fetches, and command output in real-time. Detects 50+ injection patterns in READMEs, HTML comments, and docs.
 - [claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery) - Advanced hook patterns and techniques for Claude Code security automation.
@@ -228,6 +229,7 @@
 
 - [Plugin Discovery & Trust Model](https://code.claude.com/docs/en/discover-plugins) - Official plugin marketplace: trust considerations, managed restrictions, organizational controls.
 - [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic's official managed plugin directory.
+
 - [claude-code-safety-net](https://github.com/kenryu42/claude-code-safety-net) - Supply-chain safety plugin: intercepts destructive commands before execution.
 - [MCP Server Security Standard](https://github.com/mcp-security-standard/mcp-server-security-standard) - Certification framework for MCP servers with compliance levels and evidence schemas.
 - [awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins) - Curated list of slash commands, subagents, MCP servers, and hooks.
