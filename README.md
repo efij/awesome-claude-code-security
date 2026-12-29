@@ -88,6 +88,7 @@
 *Isolating AI agent code execution from your host system.*
 
 - [Arrakis](https://github.com/abshkbh/arrakis) - Self-hosted MicroVM sandbox for AI agents with backtracking, REST API, Python SDK, and Firecracker-based isolation.
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Run Claude Code in a local Linux microVM while keeping your Claude subscription token on the host.
 - [microsandbox](https://github.com/zerocore-ai/microsandbox) - Open-source self-hosted MicroVM sandboxes with sub-200ms startup, hardware-level isolation via libkrun. ~3.3k stars.
 - [agent-infra/sandbox](https://github.com/agent-infra/sandbox) - All-in-one Docker sandbox for AI agents: browser, shell, file, MCP, and VS Code server in a container.
 - [sandbox-agent (Rivet)](https://github.com/rivet-dev/sandbox-agent) - Run Claude Code and other coding agents in sandboxes controlled over HTTP.
