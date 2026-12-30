@@ -263,6 +263,7 @@
 - [claude-code-security-review](https://github.com/anthropics/claude-code-security-review) - Official Anthropic GitHub Action for AI-powered security review of PRs.
 - [Snyk agent-scan](https://github.com/snyk/agent-scan) - Professional scanner: AI agents, MCP servers, skills. Auto-discovers and validates across 15+ risk categories.
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Claude Code skills for security research, vulnerability detection, and audit workflows.
+- [igotchu](https://github.com/abhijeeth12/igotchu) - Evidence-gated security, supply-chain, and SEO audit plugin & zero-dep Python CLI (stack-filtered RAG, SHA-256 file:line locking, blind igc-verifier, SARIF 2.1.0, 10-repo benchmarks).
 - [Claude Code Security Auditor](https://github.com/danielrosehill/Claude-Code-Security-Auditor) - Pattern for device-level security audits using Claude Code.
 
 ### MCP Scanners
